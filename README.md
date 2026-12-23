@@ -1,2 +1,1 @@
-# jarvis
-Projeto criado pelo Jarvis MK2
+Esta conta é a casa dos projetos do Jarvis MK2, onde ele guarda projetos e compila APKs pelo GitHub Actions.
